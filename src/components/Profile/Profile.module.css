@@ -1,0 +1,22 @@
+.profile {
+    width: 300px;
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    margin: 0 auto;
+  }
+  
+  .description {
+    text-align: center;
+  }
+  
+  .avatar {
+    width: 100px;
+  }
+  
+  .stats {
+    display: flex;
+    justify-content: space-between;
+    padding: 0;
+    list-style: none;
+  }

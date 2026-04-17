@@ -1,0 +1,24 @@
+.statistics {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-bottom: 20px;
+    
+  }
+  
+  .statList {
+    display: flex;
+    list-style: none;
+    padding: 0;
+    justify-content: center;
+    align-items: center;
+  }
+  
+  .item {
+    margin-right: 10px;
+    flex: 1;
+    text-align: center;
+    padding: 15px 0;
+    color: white;
+  }
+
+  
